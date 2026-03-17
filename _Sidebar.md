@@ -1,7 +1,3 @@
-<table>
-<tr>
-  <!-- Sidebar Column -->
-  <td style="width: 250px; vertical-align: top; padding: 10px; background-color: #f5f5f5; border-radius: 10px;">
     <h3 align="center">📝 Quick Info</h3>
     <p><b>Bot Name:</b> Randomnius</p>
     <p><b>Version:</b> 1.0.0</p>
@@ -25,7 +21,3 @@
     <p><a href="#📜-commands">Commands</a></p>
     <p><a href="#🧪-dev-section-how-it-works">Dev</a></p>
     <p><a href="https://exoo25.github.io/Randomnius">Site</a></p>
-  </td>
-  </td>
-</tr>
-</table>
