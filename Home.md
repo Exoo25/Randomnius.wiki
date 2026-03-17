@@ -88,15 +88,9 @@ Generates a debate topic ⚔️
 
 # 🧪 Dev Section (How It Works)
 
-## 🔑 Environment Setup
-
-```python
-load_dotenv()
-biryani = os.getenv("DISCORD_TOKEN")
-butterchicken = os.getenv("GEMINI_API")
-```
-
-* Loads secrets from `.env`
+## 🔑Setup
+* Add your real Tokens!
+* (Get Your Discord Application Token)[https://discord.com/developers/applications] & also (Get Your Gemini API key)[googleaistudiogoogle.com]
 * Keeps tokens safe 🔒
 
 ---
