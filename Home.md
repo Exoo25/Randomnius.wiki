@@ -197,14 +197,7 @@ quiet_enabled = not quiet_enabled
 pip install discord google-generativeai python-dotenv
 ```
 
-### 2. Create `.env`
-
-```
-DISCORD_TOKEN=your_token_here
-GEMINI_API=your_api_key_here
-```
-
-### 3. Run the bot
+### 2. Run the bot
 
 ```bash
 python bot.py
