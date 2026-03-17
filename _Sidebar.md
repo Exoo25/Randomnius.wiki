@@ -19,9 +19,9 @@
   <hr style="border: 0.5px solid #ddd;">
 
   <h3 style="text-align: center;">📊 Stats</h3>
-  <p><strong>Servers:</strong> 123</p>
-  <p><strong>Active Channels:</strong> 45</p>
-  <p><strong>Users Interacted:</strong> 2,345</p>
+  <p><strong>Servers:</strong> 1</p>
+  <p><strong>Active Channels:</strong> 1</p>
+  <p><strong>Users Interacted:</strong> 16</p>
 
   <hr style="border: 0.5px solid #ddd;">
 
